@@ -1,1 +1,1 @@
-Welcome to the Pixiv_Downloader wiki!
+Welcome to the Pixiv Downloader wiki!
